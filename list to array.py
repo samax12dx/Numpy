@@ -1,0 +1,15 @@
+import numpy as np 
+my_list=[1,2,3,4,5]
+my_array=np.array(my_list)
+my_array2=np.array([1,2.3,3,4])
+print(my_list)
+print(my_array)
+print(my_array2)
+print(type(my_list))
+print(type(my_array))
+print(type(my_array2))
+print(my_list[3])
+print(my_array[3])
+print(my_array2[3])
+print(type(my_list[3]))
+print(type(my_array2[1]))
